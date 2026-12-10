@@ -28,6 +28,7 @@ class TestUdpRxConfig(TrafficTestConfig):
 			"loss within the allowed percentage."
 		)
 	)
+	version = OrcraftConfigField.Text(default="1.1.0")
 
 	max_loss_percent = OrcraftConfigField.Numeric(default=1.0, label="Max Loss Percent")
 

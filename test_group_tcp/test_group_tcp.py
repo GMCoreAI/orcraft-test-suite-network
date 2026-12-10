@@ -20,6 +20,7 @@ class TestGroupTcpConfig(OrcraftTestGroupConfig):
 			"the SUT transmitting, the SUT receiving, and both directions at once."
 		)
 	)
+	version = OrcraftConfigField.Text(default="1.1.0")
 	tests = OrcraftConfigField.Tests(
 		default_factory=lambda: [
 			TestTcpTx(),

@@ -24,6 +24,7 @@ class TestTcpTxConfig(TrafficTestConfig):
 			"the sum over the link partners, and the case passes when every link partner's stream reaches the minimum."
 		)
 	)
+	version = OrcraftConfigField.Text(default="1.1.0")
 
 	matrix = OrcraftConfigField.Matrix(
 		OrcraftConfigField.Dimension("buffer_length", ("64K", "1M")),

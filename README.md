@@ -8,7 +8,6 @@ All machines are Orcraft endpoints. The traffic runs on a test network of its ow
 
 - TCP Traffic
 - UDP Traffic
-- Power States
 
 The entry point is `test_suite_network.py`.
 

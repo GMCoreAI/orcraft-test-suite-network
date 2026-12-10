@@ -21,7 +21,7 @@ class TestSuiteNetworkConfig(OrcraftTestSuiteConfig):
 			"the addresses the controller uses to reach them."
 		)
 	)
-	version = OrcraftConfigField.Text(default="0.0.1")
+	version = OrcraftConfigField.Text(default="1.1.0")
 	groups = OrcraftConfigField.Groups(
 		default_factory=lambda: [
 			TestGroupTcp(),
