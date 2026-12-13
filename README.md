@@ -4,6 +4,20 @@ An example Orcraft suite for a test that several machines run together: it measu
 
 All machines are Orcraft endpoints. The traffic runs on a test network of its own, separate from the network the controller uses to reach the machines, and every machine finds its own test address when the test runs.
 
+## About Orcraft
+
+[Orcraft](https://orcraft.app) is the platform for test development and orchestration that lets you and your AI agents run the entire testing operation.
+
+You and your AI agents write the test logic, in plain Python. The Orcraft framework takes care of the rest: the GUI, the configuration, the machines the tests run on, getting the code to them, the logs, the results and the CI run.
+
+Install with:
+
+```
+pip install orcraft
+```
+
+[Watch the demo](https://orcraft.app/demo/) · [Getting started](https://orcraft.app/setup/getting-started/)
+
 ## Groups
 
 - TCP Traffic
